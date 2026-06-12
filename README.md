@@ -1,4 +1,4 @@
-# AgroForte# 🌱 AgroFortuna - Cultivando o Futuro
+# 🌱 AgroFortuna - Cultivando o Futuro
 
 ![AgroFortuna Banner](https://images.unsplash.com/photo-1501004318641-b39e6451bec6)
 
